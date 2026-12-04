@@ -1,0 +1,237 @@
+{
+  "dataset_id": "cpsc-powerbank-seed-v1",
+  "retrieved_on": "2026-11-21",
+  "sources": [
+    {
+      "url": "https://www.saferproducts.gov/SPDB.zip",
+      "sha256": "db45faa04c45458485218f9aa762e26d9a1cf6a428f8e7b9b2c13cf274b4af9a",
+      "disclaimer": "Disclaimer: CPSC does not guarantee the accuracy, completeness, or adequacy of the contents of the Publicly Available Consumer Product Safety Information Database on SaferProducts.gov, particularly with respect to information submitted by people outside of CPSC."
+    },
+    {
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallTitle=Anker",
+      "sha256": "f574fb74dda6392e76d0d5b7153f56a218cfbdc5ed47984a78314362a779f71c"
+    }
+  ],
+  "description": "Small connector and replay fixture. Incident text is a projection of keyword hits, with IDs for lookup, and carries no verified outcomes. Recall images are asset references.",
+  "documents": [
+    {
+      "source_type": "official_recall",
+      "source_record_id": "25011",
+      "source_url": "https://www.cpsc.gov/Recalls/2025/Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations",
+      "published_at": "2024-10-17",
+      "brand": "Anker",
+      "models": [
+        "A1647",
+        "A1652"
+      ],
+      "text": "Recall 25-011 concerns Anker power bank models A1642, A1647 and A1652. The notice describes a battery overheating risk.",
+      "text_kind": "official_notice",
+      "hazards": [
+        "Battery overheating may cause burns or fire."
+      ],
+      "assets": [
+        {
+          "type": "image",
+          "url": "https://www.cpsc.gov/s3fs-public/anker-1.png",
+          "caption": "Recalled Anker Power Bank A1642"
+        },
+        {
+          "type": "image",
+          "url": "https://www.cpsc.gov/s3fs-public/anker-2.png",
+          "caption": "Recalled Anker Power Bank A1647"
+        },
+        {
+          "type": "image",
+          "url": "https://www.cpsc.gov/s3fs-public/anker-3.png",
+          "caption": "Recalled Anker Power Bank A1652"
+        }
+      ]
+    },
+    {
+      "source_type": "official_recall",
+      "source_record_id": "25338",
+      "source_url": "https://www.cpsc.gov/Recalls/2025/More-than-One-Million-Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations",
+      "published_at": "2025-06-12",
+      "brand": "Anker",
+      "models": [
+        "A1263"
+      ],
+      "text": "Recall 25-338 concerns qualifying U.S. units of the Anker PowerCore 10000, model A1263. Applicability depends on the serial number.",
+      "text_kind": "official_notice",
+      "hazards": [
+        "Battery overheating may cause burns or fire."
+      ],
+      "assets": [
+        {
+          "type": "image",
+          "url": "https://www.cpsc.gov/s3fs-public/A1263-1.jpg",
+          "caption": "Recalled Anker A1263 power bank"
+        }
+      ]
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20190604-FDEFD-1878450",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2019-08-07",
+      "brand": "Anker",
+      "models": [
+        "A1263"
+      ],
+      "text": "Anker A1263. Public incident report. Narrative mentions: fire.",
+      "matched_terms": [
+        "fire"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20240617-4480B-2147338557",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2024-07-25",
+      "brand": "Anker",
+      "models": [
+        "A1263"
+      ],
+      "text": "Anker A1263. Public incident report. Narrative mentions: fire.",
+      "matched_terms": [
+        "fire"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20241022-9B4B7-2147335816",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2024-11-08",
+      "brand": "Anker",
+      "models": [
+        "A1647"
+      ],
+      "text": "Anker A1647. Public incident report. Narrative mentions: charging.",
+      "matched_terms": [
+        "charging"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20250919-CBF04-2147327684",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2025-11-19",
+      "brand": "Anker",
+      "models": [
+        "A1647"
+      ],
+      "text": "Anker A1647. Public incident report. Narrative mentions: overheating, charging.",
+      "matched_terms": [
+        "overheating",
+        "charging"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20251020-DA8AF-2147326945",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2025-11-26",
+      "brand": "Anker",
+      "models": [
+        "A1652"
+      ],
+      "text": "Anker A1652. Public incident report.",
+      "matched_terms": [],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20260506-E9098-2147319692",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2026-05-26",
+      "brand": "Anker",
+      "models": [
+        "A1647"
+      ],
+      "text": "Anker A1647. Public incident report. Narrative mentions: fire, charging.",
+      "matched_terms": [
+        "fire",
+        "charging"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20260719-61E46-2147313711",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2026-08-11",
+      "brand": "Anker",
+      "models": [
+        "A1647"
+      ],
+      "text": "Anker A1647. Public incident report. Narrative mentions: fire, charging.",
+      "matched_terms": [
+        "fire",
+        "charging"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20260803-026D5-2147312946",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2026-08-19",
+      "brand": "Anker",
+      "models": [
+        "A1647"
+      ],
+      "text": "Anker A1647. Public incident report. Narrative mentions: fire, overheating, charging.",
+      "matched_terms": [
+        "fire",
+        "overheating",
+        "charging"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20261003-C0CE9-2147308408",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2026-10-22",
+      "brand": "Anker",
+      "models": [
+        "A1277"
+      ],
+      "text": "Anker A1277. Public incident report. Narrative mentions: smoke, fire.",
+      "matched_terms": [
+        "smoke",
+        "fire"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    },
+    {
+      "source_type": "public_incident_report",
+      "source_record_id": "20261019-DBC10-2147307638",
+      "source_url": "https://www.saferproducts.gov/PublicSearch",
+      "published_at": "2026-11-05",
+      "brand": "Anker",
+      "models": [
+        "A1652"
+      ],
+      "text": "Anker A1652. Public incident report. Narrative mentions: fire.",
+      "matched_terms": [
+        "fire"
+      ],
+      "text_kind": "keyword_projection_unverified",
+      "assets": []
+    }
+  ]
+}

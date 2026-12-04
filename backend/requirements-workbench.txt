@@ -1,0 +1,8 @@
+-r requirements-report-chat.txt
+redis==8.1.0
+mcp==2.3.0
+pillow==13.0.0
+python-multipart==0.0.34
+pymysql>=1.1,<2
+PyJWT[crypto]==2.15.1
+pdfplumber==0.11.11

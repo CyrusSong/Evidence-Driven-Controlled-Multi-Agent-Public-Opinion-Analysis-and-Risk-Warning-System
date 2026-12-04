@@ -1,0 +1,49 @@
+{
+  "pdf_corpus": {
+    "source_pdfs": 33,
+    "physical_pages": 832,
+    "questions": 253,
+    "answerable": 200,
+    "unanswerable": 53
+  },
+  "status_delivery_fixture": {
+    "api_processes": 2,
+    "worker_processes": 2,
+    "fixture_mode": true,
+    "backlog_hold_seconds": 3,
+    "polling_interval_seconds": 0.25,
+    "poll": {
+      "mode": "polling",
+      "jobs": 12,
+      "read_only_status_sql": 219,
+      "client_status_gets": 207,
+      "observed_seconds_p50": 5.617,
+      "observed_seconds_max": 5.859
+    },
+    "sse": {
+      "mode": "sse",
+      "jobs": 12,
+      "read_only_status_sql": 36,
+      "client_status_gets": 0,
+      "observed_seconds_p50": 5.618,
+      "observed_seconds_max": 6.219
+    }
+  },
+  "h20_live_case": {
+    "source_documents_in_collection": 3,
+    "completed_host_sections_on_evidence_branch": 5,
+    "report_markdown_bytes": 2821,
+    "report_html_bytes": 4077
+  },
+  "h20_checkpoint_fixture": {
+    "hard_process_restarts": 2,
+    "initial_media_retrieval_calls": 5,
+    "extra_media_calls_across_restarts_and_reuse_branch": 0,
+    "extra_media_calls_on_refetch_branch": 5,
+    "original_and_reuse_branch_each": {
+      "completed_host_sections": 5,
+      "discussion_records": 15
+    },
+    "original_markdown_bytes_unchanged_after_branch": true
+  }
+}

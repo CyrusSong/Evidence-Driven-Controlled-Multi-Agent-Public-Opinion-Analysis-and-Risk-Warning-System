@@ -1,0 +1,2 @@
+-r requirements-workbench.txt
+pytest==9.2.0

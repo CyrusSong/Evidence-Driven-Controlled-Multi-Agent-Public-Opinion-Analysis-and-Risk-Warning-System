@@ -1,0 +1,103 @@
+{
+  "dataset_id": "cpsc-samsung-slide-in-range-pilot-v1",
+  "retrieved_on": "2026-11-21",
+  "scope": "炉灶旋钮误触",
+  "note": "本样例选取部分型号与记录。时间以各记录首次公开日期为准，消费者报告采用去标识摘要。",
+  "sources": [
+    {
+      "type": "cpsc_recall_notice",
+      "url": "https://www.cpsc.gov/Recalls/2024/Samsung-Recalls-Slide-In-Electric-Ranges-Due-to-Fire-Hazard"
+    },
+    {
+      "type": "cpsc_recall_api",
+      "url": "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallNumber=24335"
+    },
+    {
+      "type": "saferproducts_public_terms",
+      "url": "https://www.saferproducts.gov/Business/Acknowledge"
+    }
+  ],
+  "documents": [
+    {
+      "brand": "Samsung",
+      "theme": "炉灶旋钮误触",
+      "source_type": "public_incident_report",
+      "source_record_id": "20150323-07996-2147434324",
+      "source_url": "https://www.saferproducts.gov/PublicSearch/Detail?ReportId=1474926",
+      "published_at": "2015-04-15",
+      "models": [
+        "NE58F9710WS"
+      ],
+      "text_kind": "sanitized_source_summary",
+      "text": "提交人称，接触电炉前方旋钮时炉头容易被意外开启。公开报告以 NE58F9710WS 标识型号，召回关联栏为空。",
+      "assets": []
+    },
+    {
+      "brand": "Samsung",
+      "theme": "炉灶旋钮误触",
+      "source_type": "official_recall",
+      "source_record_id": "24335",
+      "source_url": "https://www.cpsc.gov/Recalls/2024/Samsung-Recalls-Slide-In-Electric-Ranges-Due-to-Fire-Hazard",
+      "published_at": "2024-08-08",
+      "models": [
+        "NE63T8511SS/AA",
+        "NE63T8311SS/AA",
+        "NE58F9710WS/AA"
+      ],
+      "text_kind": "official_notice",
+      "text": "CPSC 公布三星嵌入式电炉召回 24-335。公告指出前置旋钮可能因意外接触而启动炉头，造成火灾风险。三星提供适配的旋钮锁或护罩。样例记录公告列出的三个型号，完整型号见公告。",
+      "hazards": [
+        "前置旋钮因意外接触启动，可能造成火灾。"
+      ],
+      "assets": [
+        {
+          "type": "image",
+          "url": "https://www.cpsc.gov/s3fs-public/Samsung-slide-in-4.JPG",
+          "caption": "CPSC 公告展示的 Samsung Electric Range NE63T8111SS/AA，属于公告中另一个型号。"
+        }
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "theme": "炉灶旋钮误触",
+      "source_type": "public_incident_report",
+      "source_record_id": "20240823-6E114-2147336967",
+      "source_url": "https://www.saferproducts.gov/PublicSearch/Detail?ReportId=4875461",
+      "published_at": "2024-09-12",
+      "models": [
+        "NE63T8511SS/AA"
+      ],
+      "text_kind": "sanitized_source_summary",
+      "text": "提交人称，经过电炉时旋钮被意外触动，炉面上的塑料容器随后熔化。详情页关联 CPSC 公告 24-335。",
+      "assets": []
+    },
+    {
+      "brand": "Samsung",
+      "theme": "炉灶旋钮误触",
+      "source_type": "public_incident_report",
+      "source_record_id": "20250211-0D498-2147333252",
+      "source_url": "https://www.saferproducts.gov/PublicSearch/Detail?ReportId=5144772",
+      "published_at": "2025-03-03",
+      "models": [
+        "NE63T8511SS/AA"
+      ],
+      "text_kind": "sanitized_source_summary",
+      "text": "提交人报告该炉灶的旋钮容易开启，并叙述了炉具内部冒烟现象。详情页关联 CPSC 公告 24-335。内部冒烟与旋钮问题的因果关系待核实。",
+      "assets": []
+    },
+    {
+      "brand": "Samsung",
+      "theme": "炉灶旋钮误触",
+      "source_type": "public_incident_report",
+      "source_record_id": "20251130-B9525-2147326007",
+      "source_url": "https://www.saferproducts.gov/PublicSearch/Detail?ReportId=5764651",
+      "published_at": "2025-12-17",
+      "models": [
+        "NE63T8311SS/AA"
+      ],
+      "text_kind": "sanitized_source_summary",
+      "text": "提交人称，安装召回补救套件后，仍观察到部分炉头可以被意外开启。详情页关联 CPSC 公告 24-335。",
+      "assets": []
+    }
+  ]
+}
